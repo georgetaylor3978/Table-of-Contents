@@ -329,6 +329,94 @@ body {
 }
 
 
+
+/* ===== Theme Toggle Button ===== */
+.theme-toggle {
+    background: rgba(59,130,246,.08);
+    border: 1px solid rgba(59,130,246,.18);
+    border-radius: 12px;
+    width: 40px; height: 40px;
+    display: grid; place-items: center;
+    cursor: pointer; color: #93c5fd;
+    transition: all .2s ease;
+}
+.theme-toggle:hover { background: rgba(59,130,246,.15); border-color: rgba(59,130,246,.4); transform: scale(1.05); }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+html[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+
+
+/* ============================================================
+   ===== LIGHT THEME (default) — html[data-theme="light"] =====
+   Placed before the Win95 block so Win95 still wins when active.
+   ============================================================ */
+html[data-theme="light"] body { background: #f4f6fb; color: #1e293b; }
+
+html[data-theme="light"] .header {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(15,23,42,.05);
+}
+html[data-theme="light"] .logo-icon { box-shadow: 0 4px 12px rgba(37,99,235,.25); }
+html[data-theme="light"] .header h1 { color: #0f172a; }
+html[data-theme="light"] .subtitle { color: #64748b; }
+
+html[data-theme="light"] .theme-toggle { background: #f1f5f9; border-color: #e2e8f0; color: #475569; }
+html[data-theme="light"] .theme-toggle:hover { background: #e2e8f0; border-color: #cbd5e1; }
+html[data-theme="light"] .wizard-btn { background: #f1f5f9; border-color: #e2e8f0; }
+html[data-theme="light"] .wizard-btn:hover { background: #e2e8f0; border-color: #cbd5e1; box-shadow: 0 4px 14px rgba(15,23,42,.1); }
+
+html[data-theme="light"] .data-status { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+html[data-theme="light"] .status-dot { background: #3b82f6; }
+html[data-theme="light"] .data-status.loaded { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+html[data-theme="light"] .data-status.loaded .status-dot { background: #10b981; }
+html[data-theme="light"] .data-status.error { background: #fef2f2; color: #b91c1c; border-color: #fecaca; }
+
+html[data-theme="light"] .how-to-banner { background: #eff6ff; border-bottom: 1px solid #dbeafe; }
+html[data-theme="light"] .how-to-toggle { color: #1d4ed8; }
+html[data-theme="light"] .how-to-toggle:hover { color: #1e40af; }
+html[data-theme="light"] .how-to-details { color: #475569; }
+html[data-theme="light"] .how-to-details code { background: #dbeafe; color: #1e40af; }
+html[data-theme="light"] .how-to-details strong { color: #0f172a; }
+
+html[data-theme="light"] .loading-state,
+html[data-theme="light"] .error-state { color: #64748b; }
+html[data-theme="light"] .spinner { border-color: #dbeafe; border-top-color: #2563eb; }
+
+html[data-theme="light"] .category-heading { color: #1e3a8a; border-bottom-color: #dbeafe; }
+html[data-theme="light"] .category-heading .cat-count { background: #dbeafe; color: #1d4ed8; }
+
+html[data-theme="light"] .dash-card {
+    background: #ffffff;
+    border-color: #e2e8f0;
+    box-shadow: 0 1px 3px rgba(15,23,42,.06);
+}
+html[data-theme="light"] .dash-card:hover { border-color: #93c5fd; box-shadow: 0 10px 30px rgba(37,99,235,.12); }
+html[data-theme="light"] .dash-card.link-card:hover { border-color: #fcd34d; box-shadow: 0 10px 30px rgba(245,158,11,.15); }
+html[data-theme="light"] .card-title { color: #0f172a; }
+html[data-theme="light"] .card-desc { color: #475569; }
+html[data-theme="light"] .card-meta { color: #64748b; }
+html[data-theme="light"] .card-meta .lang-badge { background: #eff6ff; color: #1d4ed8; }
+html[data-theme="light"] .card-meta .lang-badge.link-badge { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+html[data-theme="light"] .topic-tag { background: #eff6ff; color: #1d4ed8; border-color: #dbeafe; }
+html[data-theme="light"] .btn-secondary { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+html[data-theme="light"] .btn-secondary:hover { background: #dbeafe; border-color: #93c5fd; }
+
+html[data-theme="light"] .footer { color: #64748b; border-top-color: #e2e8f0; }
+html[data-theme="light"] .footer a { color: #2563eb; }
+
+/* Wizard modal */
+html[data-theme="light"] .wizard-modal-overlay { background: rgba(15,23,42,.45); }
+html[data-theme="light"] .wizard-modal {
+    background: #ffffff; border-color: #e2e8f0;
+    box-shadow: 0 24px 80px rgba(15,23,42,.25);
+}
+html[data-theme="light"] .wizard-prompt { color: #1e3a8a; }
+html[data-theme="light"] .wizard-prompt.error { color: #dc2626; }
+html[data-theme="light"] .wizard-input { background: #f8fafc; color: #0f172a; border-color: #cbd5e1; }
+html[data-theme="light"] .wizard-input:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px rgba(59,130,246,.15); }
+
 /* ============================================================
    ===== WINDOWS 95 RETRO THEME  (active on hidden tab) =====
    ============================================================ */
